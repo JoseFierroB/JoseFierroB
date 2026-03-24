@@ -1,5 +1,10 @@
 ### Hi there, I'm José Fierro 👋
 
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JoseFierroB&show_icons=true&theme=radical" alt="JoseFierroB's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseFierroB&layout=compact&theme=radical" alt="Top Languages" />
+</div>
+
 **Molecular Biotechnology Engineer & MSc Bioinformatics candidate**
 
 I am passionate about the intersection of **AI and Biosecurity**, currently focusing on LLM audits for biological risks, computational metagenomics, and developing scalable bioinformatics workflows for multi-omics data. 
